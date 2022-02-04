@@ -64,6 +64,10 @@ dfs.Compute();
 
 * Since `w` was not reachable from `u`, the search is restarted.
 
+_Tip :_
+
+> The algorithm will not reach  `w` and `z` if you set a root vertex with `dfs.SetRootVertex(rootVertex)`, you must set `dfs.ProcessAllComponents` to `true`. 
+
 ![7](images/DFS/Depth_First_Search_Example_dfs_visitw.png)
 
 * Finishing graph
